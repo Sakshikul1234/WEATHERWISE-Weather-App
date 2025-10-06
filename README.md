@@ -1,31 +1,16 @@
 # 🌦️ WeatherWise® - Advanced Weather Radar App
 
-<div align="center">
-  <img src="https://img.shields.io/badge/React-18.3.1-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
-  <img src="https://img.shields.io/badge/Vite-5.4.10-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4.17-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License"/>
-</div>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/yourusername/weatherwise/main/preview.png" alt="WeatherWise Preview" width="800"/>
-</p>
-
-<p align="center">
-  <strong>Your intelligent companion for real-time weather insights and forecasts.</strong><br/>
-  Advanced weather radar with real-time forecasts, air quality monitoring, and interactive maps.
-</p>
-
----
-
 ## 🚀 Overview
 
 **WeatherWise®** is a modern, fully responsive weather application built with **React**, **Vite**, and **Tailwind CSS**.  
 It delivers real-time weather forecasts, radar maps, and air quality data using the **OpenWeatherMap API**, presented in a sleek, animated interface.
 
 ---
+<img width="1908" height="943" alt="Screenshot (354)" src="https://github.com/user-attachments/assets/655921ba-f56e-4f1f-bf1a-78f75da2a8ac" />
+<img width="1920" height="926" alt="image" src="https://github.com/user-attachments/assets/7838cc17-f636-4e99-91aa-6d26c67c0bf8" />
+<img width="1920" height="869" alt="Screenshot (356)" src="https://github.com/user-attachments/assets/9c8224ce-6358-4bca-8316-be84d2cb4b61" />
+
+
 
 ## 🌟 Features
 
